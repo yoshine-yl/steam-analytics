@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #101a29; color: #e5edf7; font-family: Arial, sans-serif; }
+.painel { max-width: 1440px; margin: auto; padding: 28px; }
+header { border-bottom: 1px solid #34465d; padding-bottom: 20px; margin-bottom: 22px; }
+h1 { margin: 0; font-size: 34px; color: #8dc9f5; }
+header p, footer { color: #b6c7d9; }
+a { color: #8dc9f5; }
+.filtros, .indicadores, .graficos { display: grid; gap: 16px; margin-bottom: 20px; }
+.filtros, .indicadores { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.filtros { background: #17263a; padding: 20px; border-radius: 10px; }
+.filtros label { display: block; margin-bottom: 10px; }
+.filtros input[type=radio] { margin: 8px; }
+#filtro-genero, #filtro-plataforma { color: #182536; }
+.periodo { grid-column: 1 / -1; }
+.indicador { background: #17263a; border: 1px solid #34465d; padding: 18px; border-radius: 10px; }
+.indicador p { margin: 0; color: #b6c7d9; }
+.indicador h2 { margin: 12px 0 0; color: #8dc9f5; font-size: 30px; }
+.graficos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.graficos > div { overflow: hidden; border-radius: 10px; }
+footer { font-size: 13px; }
+@media (max-width: 800px) { .filtros, .indicadores, .graficos { grid-template-columns: 1fr; } }
