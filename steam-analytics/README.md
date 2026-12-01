@@ -34,6 +34,10 @@ Abra http://127.0.0.1:8050 no navegador. Para executar somente a limpeza: `pytho
 
 Quatro filtros: gênero, plataforma, tipo de preço e intervalo de anos. Um callback recebe quatro valores e retorna sete resultados: três indicadores e quatro gráficos (barras, linha, pizza e dispersão). O preço médio e o gráfico de dispersão utilizam `preco_brl`. A aprovação média é a média simples das porcentagens individuais dos jogos. A limpeza é realizada na inicialização, nunca no callback. Filtros sem resultados exibem mensagem e indicadores vazios.
 
+## Integrantes
+- Elys Anjos
+- Gabriel Fank
+
 ## Uso de IA
 
 ChatGPT auxiliou na elaboração do código como orientador, README, código CSS.
